@@ -112,8 +112,7 @@ jobs:
       - name: Analisis estatico de seguridad (Semgrep SAST)
         shell: bash
         run: |
-          python -m pip install --upgrade pipx
-          pipx install semgrep
+          python -m pip install semgrep
           semgrep scan \
             --config p/default \
             --config p/security-audit \
